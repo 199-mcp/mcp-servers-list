@@ -21,6 +21,9 @@ All repositories follow the naming convention `mcp-{name}` and include the follo
 ### Voice & Audio
 - [**mcp-elevenlabs-plus**](https://github.com/199-biotechnologies/mcp-elevenlabs-plus) - Fork of ElevenLabs MCP server with enhanced conversational AI features
 
+### Commerce & Shopping
+- [**buywhere-mcp**](https://github.com/BuyWhere/buywhere-mcp) - MCP server for BuyWhere's product catalog with tools for product search, pricing, comparison, and affiliate link retrieval
+
 ### Health & Biometrics
 - [**mcp-oura**](https://github.com/199-biotechnologies/mcp-oura) - An updated MCP server for Oura
 - [**mcp-phenoage-clock**](https://github.com/199-biotechnologies/mcp-phenoage-clock) - MCP server for calculating biological age using the Morgan Levine PhenoAge clock
