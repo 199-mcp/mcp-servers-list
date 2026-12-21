@@ -29,6 +29,7 @@ All repositories follow the naming convention `mcp-{name}` and include the follo
 - [**mcp-limitless-plus**](https://github.com/199-biotechnologies/mcp-limitless-plus) - Advanced MCP Server with AI-powered Limitless API features: natural time queries, meeting detection, action item extraction, daily summaries, and speaker analytics
 - [**mcp-send-email**](https://github.com/199-biotechnologies/mcp-send-email) - Send emails directly from Cursor with this email sending MCP server
 - [**mcp-wait-timer**](https://github.com/199-biotechnologies/mcp-wait-timer) - Timer functionality for MCP
+- [**ReMynd**](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Thinking & Reasoning
 - [**mcp-better-thinking**](https://github.com/199-biotechnologies/mcp-better-thinking) - Enhanced thinking capabilities
